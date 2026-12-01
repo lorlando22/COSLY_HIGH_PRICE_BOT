@@ -1,4 +1,8 @@
 {
+  "ANUU": {
+    "notifiedAt": "2026-12-01T15:37:30.749611+00:00",
+    "milestone": 20
+  },
   "BE": {
     "notifiedAt": "2026-12-01T08:28:55.9680762+00:00",
     "milestone": 20
@@ -11,12 +15,28 @@
     "notifiedAt": "2026-12-01T11:20:36.261495+00:00",
     "milestone": 20
   },
+  "CIFR": {
+    "notifiedAt": "2026-12-01T15:37:30.749611+00:00",
+    "milestone": 20
+  },
+  "COHX": {
+    "notifiedAt": "2026-12-01T15:37:30.749611+00:00",
+    "milestone": 20
+  },
   "CYPH": {
     "notifiedAt": "2026-12-01T12:50:20.7868797+00:00",
     "milestone": 20
   },
   "EOSE": {
     "notifiedAt": "2026-12-01T14:45:08.455813+00:00",
+    "milestone": 20
+  },
+  "IRE": {
+    "notifiedAt": "2026-12-01T15:37:30.749611+00:00",
+    "milestone": 20
+  },
+  "NBIL": {
+    "notifiedAt": "2026-12-01T15:37:30.749611+00:00",
     "milestone": 20
   },
   "SMMT": {
