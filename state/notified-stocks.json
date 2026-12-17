@@ -3,12 +3,32 @@
     "notifiedAt": "2026-12-17T09:32:21.1440588+00:00",
     "milestone": 20
   },
+  "CRWG": {
+    "notifiedAt": "2026-12-17T14:32:35.0052249+00:00",
+    "milestone": 20
+  },
+  "DLLL": {
+    "notifiedAt": "2026-12-17T14:32:35.0052249+00:00",
+    "milestone": 20
+  },
   "MRNA": {
     "notifiedAt": "2026-12-17T11:51:37.9046922+00:00",
     "milestone": 20
   },
+  "MRNX": {
+    "notifiedAt": "2026-12-17T14:32:35.0052249+00:00",
+    "milestone": 20
+  },
+  "NBIL": {
+    "notifiedAt": "2026-12-17T14:32:35.0052249+00:00",
+    "milestone": 20
+  },
   "SHAZ": {
     "notifiedAt": "2026-12-17T12:28:07.3474883+00:00",
+    "milestone": 20
+  },
+  "SMCX": {
+    "notifiedAt": "2026-12-17T14:32:35.0052249+00:00",
     "milestone": 20
   },
   "SNXX": {
@@ -17,6 +37,10 @@
   },
   "SOXL": {
     "notifiedAt": "2026-12-17T09:15:21.7971639+00:00",
+    "milestone": 20
+  },
+  "STXX": {
+    "notifiedAt": "2026-12-17T14:32:35.0052249+00:00",
     "milestone": 20
   },
   "TWST": {
