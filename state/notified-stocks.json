@@ -1,8 +1,4 @@
 {
-  "ALAB": {
-    "notifiedAt": "2026-12-17T16:16:07.4526835+00:00",
-    "milestone": 20
-  },
   "AMDL": {
     "notifiedAt": "2026-12-17T19:03:30.200274+00:00",
     "milestone": 20
@@ -19,32 +15,8 @@
     "notifiedAt": "2026-12-17T14:52:01.4416795+00:00",
     "milestone": 20
   },
-  "CRWV": {
-    "notifiedAt": "2026-12-17T16:16:07.4526835+00:00",
-    "milestone": 20
-  },
-  "ORCX": {
-    "notifiedAt": "2026-12-17T16:16:07.4526835+00:00",
-    "milestone": 20
-  },
-  "RKLX": {
-    "notifiedAt": "2026-12-17T16:16:07.4526835+00:00",
-    "milestone": 20
-  },
-  "SNXX": {
-    "notifiedAt": "2026-12-17T16:16:07.4526835+00:00",
-    "milestone": 20
-  },
   "SOXL": {
     "notifiedAt": "2026-12-17T21:03:13.3238034+00:00",
-    "milestone": 20
-  },
-  "TECL": {
-    "notifiedAt": "2026-12-17T16:16:07.4526835+00:00",
-    "milestone": 20
-  },
-  "USD": {
-    "notifiedAt": "2026-12-17T16:16:07.4526835+00:00",
     "milestone": 20
   }
 }
