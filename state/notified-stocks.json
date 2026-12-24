@@ -3,6 +3,10 @@
     "notifiedAt": "2026-12-24T11:03:22.8482731+00:00",
     "milestone": 20
   },
+  "BMNU": {
+    "notifiedAt": "2026-12-24T15:14:57.053952+00:00",
+    "milestone": 20
+  },
   "CYPH": {
     "notifiedAt": "2026-12-24T14:42:05.5340593+00:00",
     "milestone": 20
@@ -15,8 +19,20 @@
     "notifiedAt": "2026-12-23T18:35:04.7050247+00:00",
     "milestone": 20
   },
+  "MSTU": {
+    "notifiedAt": "2026-12-24T15:14:57.053952+00:00",
+    "milestone": 20
+  },
+  "MSTX": {
+    "notifiedAt": "2026-12-24T15:14:57.053952+00:00",
+    "milestone": 20
+  },
   "QXL": {
     "notifiedAt": "2026-12-24T14:32:31.5216387+00:00",
+    "milestone": 20
+  },
+  "USDE": {
+    "notifiedAt": "2026-12-24T15:14:57.053952+00:00",
     "milestone": 20
   }
 }
